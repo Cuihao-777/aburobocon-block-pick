@@ -1,0 +1,38 @@
+{
+  "camera_pos": [
+    0.0,
+    -0.95,
+    1.15
+  ],
+  "target": [
+    0.1,
+    0.05,
+    0.18
+  ],
+  "blocks": [
+    {
+      "name": "earth_35cm",
+      "kind": "earth",
+      "center": [
+        0.28,
+        0.02,
+        0.175
+      ],
+      "size": 0.35,
+      "yaw": -5.5251188696671125,
+      "earth_color": "red"
+    },
+    {
+      "name": "sky_20cm",
+      "kind": "sky",
+      "center": [
+        0.28,
+        0.02,
+        0.45
+      ],
+      "size": 0.2,
+      "yaw": -18.361059042552213,
+      "primary": "blue"
+    }
+  ]
+}
